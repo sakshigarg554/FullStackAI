@@ -1,0 +1,25 @@
+{
+  "name": "c1-spec-boundaries-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Readable Specs, Contracts & Decisions: the OCA-1 brief, task cards, and the model, task and agent boundaries in real code",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "task": "tsx scripts/task.ts",
+    "scope": "tsx scripts/scope-check.ts",
+    "context": "tsx scripts/context-budget.ts",
+    "doctor": "bash scripts/doctor.sh",
+    "pin-sonnet": "bash scripts/pin-sonnet.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
